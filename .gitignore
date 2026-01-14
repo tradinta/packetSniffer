@@ -1,0 +1,17 @@
+# C++ compiler output
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.dSYM
+*.suo
+*.user
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
